@@ -2,7 +2,7 @@ import { readFile } from 'fs/promises'
 import { join } from 'path'
 import { existsSync } from 'fs'
 
-export default defineEventHandler(async (event) => {
+export default defineEventHandler(async () => {
   try {
     const filePath = join(process.cwd(), 'public', 'data', 'saved-text.txt')
     

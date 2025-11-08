@@ -28,6 +28,9 @@
 </template>
 
 <script setup lang="ts">
+import { ref } from 'vue'
+import { $fetch } from 'ofetch'
+
 const textContent = ref('')
 const saving = ref(false)
 const loading = ref(false)
@@ -44,7 +47,7 @@ const saveToFile = async () => {
   message.value = ''
   
   try {
-    const response = await $fetch('/api/save', {
+    await $fetch('/api/save', {
       method: 'POST',
       body: {
         content: textContent.value

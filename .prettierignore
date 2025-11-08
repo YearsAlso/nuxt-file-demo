@@ -1,0 +1,9 @@
+node_modules/
+.output/
+.nuxt/
+dist/
+public/data/
+logs/
+*.log
+coverage/
+*.tsbuildinfo

@@ -1,5 +1,6 @@
 import { writeFile } from 'fs/promises'
 import { join } from 'path'
+import logger from '../logger'
 
 export default defineEventHandler(async (event) => {
   try {
@@ -23,6 +24,7 @@ export default defineEventHandler(async (event) => {
     
     // 写入文件
     await writeFile(filePath, content, 'utf-8')
+    logger.info({ file: filePath, size: content.length }, 'saved file')
     
     return {
       success: true,
@@ -30,7 +32,7 @@ export default defineEventHandler(async (event) => {
       timestamp: new Date().toISOString()
     }
   } catch (error) {
-    console.error('保存文件错误:', error)
+    logger.error({ err: error }, '保存文件错误')
     throw createError({
       statusCode: 500,
       message: '保存文件失败: ' + (error as Error).message
