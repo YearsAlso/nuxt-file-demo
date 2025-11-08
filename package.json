@@ -1,0 +1,27 @@
+{
+  "name": "nuxt-file-demo",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "pm2:start": "pm2 start ecosystem.config.cjs",
+    "pm2:stop": "pm2 stop nuxt-file-demo",
+    "pm2:restart": "pm2 restart nuxt-file-demo",
+    "pm2:delete": "pm2 delete nuxt-file-demo",
+    "pm2:logs": "pm2 logs nuxt-file-demo",
+    "pm2:monit": "pm2 monit",
+    "pm2:status": "pm2 status"
+  },
+  "dependencies": {
+    "nuxt": "^4.2.1",
+    "vue": "^3.5.22",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0"
+  }
+}

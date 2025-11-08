@@ -1,0 +1,78 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+/.vscode
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+## Saved data (example data folder)
+public/data/
+
+## PM2 / process manager
+pm2.pid
+pm2.log
+pm2.error.log
+logs/
+
+## Package managers
+# npm
+package-lock.json
+# pnpm
+pnpm-lock.yaml
+# bun
+bun.lock
+
+## OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+## Build / Dependency outputs
+.output/
+.nuxt/
+.nitro/
+.cache/
+dist/
+node_modules/
+
+## Temporary / runtime
+tmp/
+temp/
+*.tmp
+*.pid
+*.seed
+
+## Logs
+*.log
+.pnpm-debug.log*
+
+## TypeScript
+*.tsbuildinfo
+
+## Coverage
+coverage/
+
+## Misc
+.env.local
+.env.*.local
+coverage/
+/.idea
